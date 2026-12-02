@@ -338,8 +338,8 @@
                 
                 // This is the secure way to call the Gemini API.
                 // The API key is left empty and will be handled by the environment.
-                const apiKey = "AIzaSyCUkFj_mtSlUupylCE3CJm7tahaFYGKudo"; 
-                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+                const apiKey = "AQ.Ab8RN6J3xvlA8awCaaT86boJh7ocSxx3tT8RiGwSeBSZWRpsZQ"; 
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
                 
                 let chatHistory = [{ role: "user", parts: [{ text: prompt }] }];
                 const payload = { contents: chatHistory };
